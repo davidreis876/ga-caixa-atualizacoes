@@ -30,9 +30,10 @@ Toque em **Guardar endereço**. O endereço entra nas licenças emitidas a parti
 
 1. No painel, toque em **Publicar a versão … para as piloto** (ou **para todas**). O painel descarrega um ZIP.
 2. Extraia o ZIP no computador.
-3. Aqui no GitHub: **Add file › Upload files**, arraste **todos** os ficheiros extraídos e toque em **Commit changes**.
+3. Aqui no GitHub (no painel, **Abrir o GitHub para carregar** leva diretamente à página): **Add file › Upload files**, arraste **todos** os ficheiros extraídos e toque em **Commit changes**. O GitHub aceita até 100 ficheiros de cada vez.
 4. Os ficheiros com o mesmo nome são substituídos. **Não apague os outros**: são das associações que não entraram nesta publicação.
-5. As caixas encontram a versão nova ao arrancar e de 6 em 6 horas. O GitHub pode demorar até 5 minutos a mostrar os ficheiros novos.
+5. No painel, toque em **Verificar publicação**: confirma, associação a associação, que os ficheiros novos já estão aqui. O GitHub pode demorar até 5 minutos a mostrar os ficheiros novos.
+6. As caixas encontram a versão nova ao arrancar e de 6 em 6 horas.
 
 Com associações piloto, repita os passos com **Publicar para as restantes** depois de as piloto confirmarem, durante alguns dias, que está tudo bem.
 
